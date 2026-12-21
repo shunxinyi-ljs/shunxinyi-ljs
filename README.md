@@ -29,11 +29,7 @@
 | **Fullstack** | Java / SpringBoot 后端 ，关注可维护、可扩展的工程实现 |
 | **Open Source** | 读源码、定位问题、跑通复现、提交修复 PR |
 
-## 🚀 Featured Projects
 
-| 项目 | 做了什么 |
-| :--- | :--- |
-| **[oss-pr-flow](https://github.com/shunxinyi-ljs/oss-pr-flow)** | 开源 PR 全流程 SOP：选题判据、修复闸门、证据审查、发布纪律。给 AI 编码助手用的 skill，装上就按同一套标准推进一个 PR。 |
 
 ## 📊 GitHub Activity
 
